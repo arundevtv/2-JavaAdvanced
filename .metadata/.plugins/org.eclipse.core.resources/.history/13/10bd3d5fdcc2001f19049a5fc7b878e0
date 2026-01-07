@@ -1,0 +1,26 @@
+package exceptions;
+
+public class Exception {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		
+		
+		
+		try {
+			int result2=10/0;
+		}
+		catch(ArithmeticException e) {
+			System.out.println("Division By zero");
+			
+		}
+		
+		
+		int result1=10/0;
+		
+		
+
+	}
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;exceptions.Exception&apos; to &apos;Exceptionz&apos;&#x0D;&#x0A;- Original project: &apos;Exceptions&apos;&#x0D;&#x0A;- Original element: &apos;exceptions.Exception&apos;&#x0D;&#x0A;- Renamed element: &apos;exceptions.Exceptionz&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Exception&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;exceptions{Exception.java[Exception" matchStrategy="1" name="Exceptionz" qualified="false" references="true" similarDeclarations="false" stamp="1736956802333" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,48 @@
+package thisKeyword;
+
+
+class TestClass{
+	
+	TestClass(){
+		System.out.println("Constructor without argument work");
+		
+	}
+	TestClass(int num){
+		System.out.println("Constructor with argument work::"+num);
+		
+	}
+	
+	
+	
+	String word="";
+	
+	
+	 void display() {
+		System.out.println("Printing::::");
+	}
+	
+	
+	void Setvalue(String word)
+	{
+		this.word=word;
+		this.display();
+		
+	}
+	
+
+	
+	
+	
+}
+
+public class ThisKeyword {
+	
+
+	public static void main(String[] args) {
+		
+		TestClass obj=new TestClass(9);
+
+
+	}
+
+}
